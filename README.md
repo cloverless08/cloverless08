@@ -3,8 +3,9 @@
 ###
 
 *No Generative AI was used in ANY of my projects unless clearly otherwise stated <3*
+*Coding should be esteemed with the same reverence as any other art form*
 
-I am a young Nuclear Engineering student who's learning development for hobby and community applications.
+I am a young Nuclear Engineering student who's learning development for personal, hobby, and open-source applications. Interested especially in C++, Rust, and Graphics.
 
 ###
 
